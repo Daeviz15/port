@@ -201,7 +201,7 @@ const Project = () => {
                       rel="noopener noreferrer"
                     >
                       <ExternalLink size={18} />
-                      <span>Live Demo</span>
+                      <span>View Project</span>
                       <ArrowUpRight
                         size={16}
                         className="transform transition-transform duration-300 group-hover/link:translate-x-1 group-hover/link:-translate-y-1"
